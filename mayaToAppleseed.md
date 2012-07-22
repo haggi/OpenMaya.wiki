@@ -1,0 +1,1 @@
+Page containing informations concerning compilation of mayaToAppleseed.
