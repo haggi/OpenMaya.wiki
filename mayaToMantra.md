@@ -14,3 +14,5 @@ What you need is:
 # mayaToMantra plugin
 What you need is:
 * Maya 2013 64bit
+* boost library, for VS 2010
+* Visual Studio 2010
