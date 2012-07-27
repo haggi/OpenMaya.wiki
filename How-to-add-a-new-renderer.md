@@ -2,5 +2,5 @@ How can a new renderer added?
 
 The procedure itself is quite easy. The complete framework consists of two parts, the script part for the maya interface and renderer registration and the c++ part for the plugin.
 
-Let's see how to create a working interface here.
-Next we want to create the plugin here.
+Let's see how to create a working interface here.<br>
+Next we want to create the plugin here.<br>
