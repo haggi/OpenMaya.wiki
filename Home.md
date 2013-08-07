@@ -2,7 +2,7 @@ Welcome to the OpenMaya wiki!
 
 First I will give an overview of the whole system, how it works and why I created it this way.
 
-[Overview](https://github.com/haggi/OpenMaya/wiki/overview)<br>
+[Overview](https://github.com/haggi/OpenMaya/wiki/Overview)<br>
 
 
 
