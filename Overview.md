@@ -1,2 +1,6 @@
-This is how a rendering works from the klick on the render button until the final image:
+This is how a rendering works from the click on the render button until the final image:
+
+All the interface elements are created as python scripts, as well as the complete renderer setup in maya what includes creation of a new renderer element and all its callbacks.
+
+So if you click the render button the scrip asso
 
