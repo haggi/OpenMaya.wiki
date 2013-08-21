@@ -8,3 +8,9 @@ The render procedure takes the arguments and calls the plugin command. Every plu
 
 After checking some attributes, the scene node is created. After creation the camera is set and then the scene is parsed. If everything worked fine the scene will be rendered: [render scene](https://github.com/haggi/OpenMaya/blob/master/src/mayaToAppleseed/src/mayatoappleseed.cpp#L119)
 
+So the basic steps are:
+* creating the scene node
+* parsing the scene
+* rendering the scene
+
+
