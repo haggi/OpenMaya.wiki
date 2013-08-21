@@ -13,4 +13,10 @@ So the basic steps are:
 * [parsing the scene](https://github.com/haggi/OpenMaya/wiki/ParseScene)
 * rendering the scene
 
+A basic class type in mayaToXXX is the _MayaObject_ class. It is an abstract class which has to be implemented in the renderer specific classes. This class contains some shortcuts to often used elements, and offers some simple access to information like visibility, node type and others. A renderer interface will create its own MayaObject class derived from the base class and add renderer specific informations. An example can be found here: [Appleseed MayaObject](https://github.com/haggi/OpenMaya/blob/master/src/mayaToAppleseed/src/mtap_common/mtap_MayaObject.h) As you can see it creates its own methods and attributes for the renderer Appleseed.
+
+Other basic classes work in exact the same way: MayaGlobals, MayaScene.
+
+Another basic type are Maya nodes. They define renderer specific maya nodes like the renderGlobals node, shaders or standin locator nodes. These nodes need an unique node ID which can be requested from autodesk.
+
 
