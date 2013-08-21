@@ -10,7 +10,7 @@ After checking some attributes, the scene node is created. After creation the ca
 
 So the basic steps are:
 * creating the scene node
-* parsing the scene
+* [parsing the scene](https://github.com/haggi/OpenMaya/wiki/ParseScene)
 * rendering the scene
 
 
