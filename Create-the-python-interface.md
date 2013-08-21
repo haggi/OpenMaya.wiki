@@ -1,1 +1,0 @@
-Here we will see how we can create the python interface for maya.
