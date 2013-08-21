@@ -6,3 +6,5 @@ So if you click the render button the script assoziated with **Render procedure*
 
 The render procedure takes the arguments and calls the plugin command. Every plugin defines a command called mayato<renderer>, e.g. mayatoappleseed(). Here we start to dive into the plugin itself. The command is defined here: [renderer command](https://github.com/haggi/OpenMaya/blob/master/src/mayaToAppleseed/src/mayatoappleseed.cpp#L38)
 
+After checking some attributes, the scene node is created. After creation the camera is set and then the scene is parsed. If everything worked fine the scene will be rendered: [render scene](https://github.com/haggi/OpenMaya/blob/master/src/mayaToAppleseed/src/mayatoappleseed.cpp#L119)
+
